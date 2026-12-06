@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spice Garden — Pure Veg Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-title">🥗 Spice Garden</span>
+        <span class="brand-sub">PURE VEG RESTAURANT</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home" data-target="home">Home</a>
+        <a href="#about" data-target="about">About</a>
+        <a href="#menu" data-target="menu">Menu</a>
+        <a href="#chefs" data-target="chefs">Our Chefs</a>
+        <a href="#delivery" data-target="delivery">Delivery</a>
+        <a href="#contact" data-target="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Home Section -->
+    <section id="home" class="card hero-wrapper">
+      <div class="hero-banner">
+        <span class="pill-light">• 100% Pure Vegetarian</span>
+        <h1>Taste the Real Flavours of India</h1>
+        <p>Fresh, hot and homemade pure veg food served with love.</p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-amber" data-scroll="menu">See Our Menu</button>
+          <button type="button" class="btn btn-light" data-scroll="delivery">Order Home Delivery</button>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <div class="mini-card">
+          <h3>👨‍🍳 Expert Chefs</h3>
+          <p>Meet our chefs and discover their delicious vegetarian specialities.</p>
+          <button type="button" class="btn btn-green" data-scroll="chefs">Meet Our Chefs</button>
+        </div>
+        <div class="mini-card">
+          <h3>🌿 100% Pure Veg</h3>
+          <p>Every dish is vegetarian and prepared with fresh ingredients and spices.</p>
+          <button type="button" class="btn btn-green" data-scroll="menu">Explore Veg Menu</button>
+        </div>
+        <div class="mini-card">
+          <h3>🛵 Home Delivery</h3>
+          <p>Choose your dishes, enter your address and get your order total instantly.</p>
+          <button type="button" class="btn btn-green" data-scroll="delivery">Order Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="card section-box">
+      <span class="pill-outline">• 100% Pure Vegetarian</span>
+      <h2>About Us</h2>
+      <p>
+        Spice Garden Restaurant opened in 2012 with just 5 tables. Today it is a loved pure
+        vegetarian family restaurant serving North Indian, South Indian and Chinese food.
+      </p>
+
+      <h3>Our Mission</h3>
+      <p>To serve tasty, healthy and affordable vegetarian food in a clean and friendly place.</p>
+
+      <h3>Why Choose Us?</h3>
+      <ul class="clean-list">
+        <li>100% pure vegetarian kitchen</li>
+        <li>Fresh ingredients every day</li>
+        <li>Clean and hygienic cooking</li>
+        <li>Family-friendly seating for 100 guests</li>
+        <li>Home delivery in 30–40 minutes</li>
+      </ul>
+
+      <h3>Opening Hours</h3>
+      <p>Monday – Sunday: 11:00 AM to 11:00 PM</p>
+
+      <button type="button" class="btn btn-green mt-12" data-scroll="chefs">
+        Meet Our Expert Chefs
+      </button>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="card section-box">
+      <span class="pill-outline">• Every dish is pure veg</span>
+      <h2>Our Pure Veg Menu</h2>
+
+      <div class="table-wrap">
+        <table class="menu-table">
+          <thead>
+            <tr>
+              <th>Dish</th>
+              <th>Category</th>
+              <th>Type</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody id="menu-table-body"></tbody>
+        </table>
+      </div>
+
+      <button type="button" class="btn btn-green mt-16" data-scroll="delivery">
+        Order These Dishes
+      </button>
+    </section>
+
+    <!-- Chefs Section -->
+    <section id="chefs" class="card section-box chefs-section">
+      <div class="center-header">
+        <span class="pill-outline">• Pure veg specialists</span>
+        <h2>Meet Our Expert Chefs</h2>
+        <p>Our chefs bring years of experience and fresh ideas to every vegetarian dish.</p>
+      </div>
+
+      <div class="chef-grid">
+        <div class="chef-card">
+          <div class="chef-avatar">👨‍🍳</div>
+          <h3>Chef Arjun Sharma</h3>
+          <div class="chef-role">Head Chef · North Indian</div>
+          <p>
+            Arjun has 15 years of experience. His Paneer Butter Masala and soft Butter Naan are
+            guest favourites.
+          </p>
+        </div>
+        <div class="chef-card">
+          <div class="chef-avatar">👩‍🍳</div>
+          <h3>Chef Meena Iyer</h3>
+          <div class="chef-role">Specialist · South Indian</div>
+          <p>
+            Meena prepares crisp dosas and fresh chutneys using traditional vegetarian family recipes.
+          </p>
+        </div>
+        <div class="chef-card">
+          <div class="chef-avatar">👨‍🍳</div>
+          <h3>Chef Rohan Patel</h3>
+          <div class="chef-role">Specialist · Indo-Chinese</div>
+          <p>
+            Rohan adds colour and crunch to our Veg Hakka Noodles with garden-fresh vegetables.
+          </p>
+        </div>
+      </div>
+
+      <div class="center-btn">
+        <button type="button" class="btn btn-green" data-scroll="menu">
+          Taste Their Specialities
+        </button>
+      </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section id="delivery" class="card section-box">
+      <div class="delivery-layout">
+        <div class="delivery-items">
+          <span class="pill-outline">• 100% Pure Veg Delivery</span>
+          <h2>Order Home Delivery</h2>
+          <p class="muted">
+            Enter a quantity for each dish you want. Your bill updates automatically.
+          </p>
+          <div id="delivery-dish-list"></div>
+        </div>
+
+        <aside class="order-summary">
+          <h3>Your Order</h3>
+          <p id="order-status-note" class="muted small">Select at least one dish to begin.</p>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <strong id="subtotal-amount">₹0</strong>
+          </div>
+          <div class="summary-row">
+            <span>Delivery fee</span>
+            <strong id="delivery-fee-amount">₹0</strong>
+          </div>
+          <hr class="divider" />
+          <div class="summary-row total-row">
+            <span>Total</span>
+            <strong id="total-amount">₹0</strong>
+          </div>
+
+          <div class="delivery-info-box">
+            <div>🛵 Estimated delivery: 30–40 minutes</div>
+            <div>Delivery fee: ₹30 per order</div>
+          </div>
+
+          <button type="button" id="place-order-btn" class="btn btn-green full-width">
+            Place Demo Order
+          </button>
+          <p class="demo-note">Demo only: no real order or payment is sent.</p>
+          <div id="order-feedback" class="feedback-box hidden"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact & Table Booking Section -->
+    <section id="contact" class="card section-box">
+      <h2>Contact &amp; Table Booking</h2>
+      <ul class="contact-details">
+        <li>📍 Station Road, Ahmedabad, Gujarat</li>
+        <li>📞 +91 98765 43210</li>
+        <li>✉️ info@spicegarden.com</li>
+      </ul>
+      <p class="small">
+        For food delivery, use our
+        <a href="#delivery" class="inline-link" data-scroll="delivery">home delivery order form</a>.
+      </p>
+
+      <form id="booking-form" class="booking-form">
+        <label for="guest-name">Name</label>
+        <input id="guest-name" type="text" placeholder="Your name" required />
+
+        <label for="guest-phone">Phone</label>
+        <input id="guest-phone" type="tel" placeholder="Your phone number" required />
+
+        <label for="booking-date">Date</label>
+        <input id="booking-date" type="date" value="2026-12-06" required />
+
+        <label for="guest-count">Number of Guests</label>
+        <input id="guest-count" type="number" min="1" max="50" value="2" required />
+
+        <button type="submit" class="btn btn-amber full-width mt-12">Book Table</button>
+      </form>
+      <div id="booking-feedback" class="feedback-box hidden"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2026 Spice Garden Pure Veg Restaurant | Made with HTML &amp; CSS
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
